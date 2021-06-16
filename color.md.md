@@ -1,4 +1,4 @@
-`html`
+```
 <!DOCTYPE html>
 <html>
 <body>
@@ -10,4 +10,4 @@
 
 </body>
 </html>
-`/html`
+```
